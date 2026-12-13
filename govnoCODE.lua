@@ -87,7 +87,7 @@ local img = Instance.new("ImageLabel")
 img.Size = UDim2.new(0, BASE_SIZE, 0, BASE_SIZE)
 img.AnchorPoint = Vector2.new(0.5, 0.5)
 img.BackgroundTransparency = 1
-img.Image = "rbxassetid://133065276440430"
+img.Image = "rbxthumb://type=Asset&id=109042200030323&w=420&h=420"
 img.ImageColor3 = Color3.fromRGB(0, 0, 0)
 img.Visible = false
 img.ZIndex = 0
